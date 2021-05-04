@@ -1,1 +1,7 @@
-<img style="background-color: blue" src="https://github.com/SeelenBacken/SoulGallery/blob/master/SoulGalery_Database.png">
+# Images
+
+* _id: String
+* content: Base64 String
+* dateTime: DateTime
+* album: String
+* tags: Array(String)

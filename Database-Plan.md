@@ -1,1 +1,1 @@
-<img style="background-color: gray" src="https://github.com/SeelenBacken/SoulGallery/blob/master/SoulGalery_Database.png">
+<img style="background-color: white" src="https://github.com/SeelenBacken/SoulGallery/blob/master/SoulGalery_Database.png">
